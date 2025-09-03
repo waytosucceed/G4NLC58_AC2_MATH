@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Does a butterfly look the same on both sides?<br><img width='35%' src='./question/1.png'>",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Do the wings of an aeroplane look the same?<br><img width='30%' src='./question/2.png'>",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Does the number 8 look the same on both halves?<br><img width='30%' src='./question/3.png'>",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Is your face perfectly the same on both sides?",
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Do your right shoe and left shoe look the same?",
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Does the letter A show reflection to its other half?",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Does the letter B show reflection to its other half?",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Does the letter R show reflection to its other half?",
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Does the letter Y show reflection to its other half?",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "I have two equal wings? Who am I?",
+    "options": ["Kiwi", "Ostrich", "Butterfly", "None"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "I am round and look the same from all sides. Who am I?",
+    "options": ["Dice", "Eraser", "Geometry box", "Ball"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q12",
+    "question": "I am a folded circle. Do my halves match?",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Which of the following fruits is the same when we cut them in half?",
+    "options": ["Mango", "Pawpaw", "Apples", "Strawberry"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which of the following letters is the same when divided by half?",
+    "options": ["P", "J", "H", "Q"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Reflection symmetry means “__________ halves”",
+    "options": ["separate", "mirror", "Different", "None"],
+    "correct": 1
+  }
+]
